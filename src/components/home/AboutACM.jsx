@@ -33,12 +33,12 @@ export function AboutACM() {
   };
 
   return (
-    <section ref={containerRef} className="py-32 bg-brand-navy relative z-30 border-b-[3px] border-brand-navy rounded-b-[3rem] -mb-[3rem] overflow-hidden">
+    <section ref={containerRef} className="py-32 bg-brand-light-blue relative z-30 border-b-[3px] border-brand-navy rounded-b-[3rem] -mb-[3rem] overflow-hidden">
       <div className="container mx-auto px-4 relative z-10">
         <div className="flex flex-col lg:flex-row gap-16 items-center">
           
           <div className="flex-1">
-            <h2 className="text-6xl md:text-[5.5rem] font-black leading-[0.9] mb-8 text-brand-light-blue flex flex-col">
+            <h2 className="text-6xl md:text-[5.5rem] font-black leading-[0.9] mb-8 text-brand-navy flex flex-col">
               <span className="overflow-hidden pb-2">
                 <motion.span 
                   custom={0}
@@ -46,7 +46,7 @@ export function AboutACM() {
                   whileInView="visible"
                   viewport={{ once: true, margin: "-100px" }}
                   variants={textRevealVariants}
-                  className="inline-block origin-left"
+                  className="inline-block origin-left text-brand-blue"
                 >
                   Not just another
                 </motion.span>
@@ -58,7 +58,7 @@ export function AboutACM() {
                   whileInView="visible"
                   viewport={{ once: true, margin: "-100px" }}
                   variants={textRevealVariants}
-                  className="inline-block origin-left text-white"
+                  className="inline-block origin-left text-brand-navy"
                 >
                   college club.
                 </motion.span>
@@ -72,7 +72,7 @@ export function AboutACM() {
                 whileInView="visible"
                 viewport={{ once: true, margin: "-100px" }}
                 variants={textRevealVariants}
-                className="text-xl md:text-2xl font-bold font-inter text-brand-light-blue/80 max-w-xl"
+                className="text-xl md:text-2xl font-bold font-inter text-brand-navy/80 max-w-xl"
               >
                 We are the central nervous system for tech culture at VIT Bhopal. 
               </motion.p>

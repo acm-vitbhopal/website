@@ -28,11 +28,11 @@ export function PastProjects() {
   };
 
   return (
-    <section className="pt-40 pb-40 bg-brand-navy relative z-10 border-b-[3px] border-brand-navy rounded-b-[3rem] -mb-[3rem] overflow-hidden" style={{ perspective: "1000px" }}>
+    <section className="pt-40 pb-40 bg-brand-light-blue relative z-10 border-b-[3px] border-brand-navy rounded-b-[3rem] -mb-[3rem] overflow-hidden" style={{ perspective: "1000px" }}>
       
       {/* Background Waves */}
-      <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none opacity-20">
-        <svg className="absolute top-0 right-0 w-[150%] md:w-full h-auto min-h-[70vh] text-brand-light-blue" viewBox="0 0 1440 600" fill="currentColor" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none opacity-40">
+        <svg className="absolute top-0 right-0 w-[150%] md:w-full h-auto min-h-[70vh] text-brand-off-white" viewBox="0 0 1440 600" fill="currentColor" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
           <path d="M0,450 C250,150 550,550 950,350 C1200,250 1440,400 1440,400 L1440,0 L0,0 Z" opacity="0.5"/>
         </svg>
       </div>
@@ -45,8 +45,8 @@ export function PastProjects() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="flex flex-col items-center mb-24 text-center"
         >
-          <h2 className="text-6xl md:text-8xl font-black mb-4 text-white">Shipped.</h2>
-          <p className="text-2xl font-bold font-inter text-brand-light-blue/80">
+          <h2 className="text-6xl md:text-8xl font-black mb-4 text-brand-navy">Shipped.</h2>
+          <p className="text-2xl font-bold font-inter text-brand-navy/80">
             Projects built by our members
           </p>
         </motion.div>
@@ -116,7 +116,7 @@ export function PastProjects() {
         </motion.div>
         
         <div className="mt-20 text-center relative z-20">
-           <Button variant="outline" className="bg-white hover:bg-brand-light-blue border-none shadow-none text-brand-blue">View all projects</Button>
+           <Button variant="primary">View all projects</Button>
         </div>
       </div>
     </section>

@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Protect massive local photos from being accidentally committed
+public/events/*
+!public/events/btp-1.jpg
+!public/events/btp-2.jpg
+!public/events/btp-3.jpg

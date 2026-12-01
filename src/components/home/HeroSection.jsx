@@ -164,15 +164,25 @@ export function HeroSection() {
         )}
       </AnimatePresence>
 
-      <section className="relative overflow-hidden bg-brand-light-blue pb-20 pt-28 lg:pb-0 lg:pt-4 border-b-[3px] border-brand-navy rounded-b-[3rem] -mb-[3rem] z-40 min-h-[95vh] flex flex-col justify-start">
+      <section className="relative overflow-hidden bg-brand-navy pb-20 pt-28 lg:pb-0 lg:pt-4 border-b-[3px] border-brand-navy rounded-b-[3rem] -mb-[3rem] z-40 min-h-[95vh] flex flex-col justify-start">
         
+        {/* Matching Subtle Grid from Preloader for seamless transition */}
+        <div
+          className="absolute inset-0 z-0 pointer-events-none opacity-[0.03]"
+          style={{
+            backgroundImage:
+              "linear-gradient(#ffffff 1px, transparent 1px), linear-gradient(90deg, #ffffff 1px, transparent 1px)",
+            backgroundSize: "100px 100px",
+          }}
+        />
+
         {/* Soft Wave Backgrounds */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none flex items-end">
           <motion.svg 
             initial={{ opacity: 0 }}
-            animate={isLoaded ? { opacity: 0.6 } : { opacity: 0 }}
+            animate={isLoaded ? { opacity: 0.08 } : { opacity: 0 }}
             transition={{ duration: 1.3, delay: 0.2, ease: premiumEase }}
-            className="absolute bottom-0 left-0 w-[200%] md:w-full h-auto min-h-[70vh] text-brand-off-white" viewBox="0 0 1440 600" fill="currentColor" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"
+            className="absolute bottom-0 left-0 w-[200%] md:w-full h-auto min-h-[70vh] text-brand-light-blue" viewBox="0 0 1440 600" fill="currentColor" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"
           >
             <path d="M0,150 C250,550 550,50 950,250 C1200,350 1440,100 1440,100 L1440,600 L0,600 Z" opacity="0.5"/>
           </motion.svg>
@@ -185,22 +195,22 @@ export function HeroSection() {
             <h1 className="mb-4 max-w-[80vw] flex flex-col items-center lg:items-start text-center lg:text-left relative z-20">
               
               {isLoaded ? (
-                <motion.div layoutId="hero-build" initial={{ color: "#FFFFFF", opacity: 1 }} animate={{ color: "#102A43", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap w-max">
+                <motion.div layoutId="hero-build" initial={{ color: "#FFFFFF", opacity: 1 }} animate={{ color: "#FFFFFF", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap w-max">
                   BUILD<motion.span initial={{ opacity: 1 }} animate={{ opacity: 1 }} transition={{ duration: 0 }}>.</motion.span>
                 </motion.div>
               ) : (
-                <div style={{ color: "#102A43" }} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap w-max opacity-0">
+                <div style={{ color: "#FFFFFF" }} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap w-max opacity-0">
                   BUILD<span>.</span>
                 </div>
               )}
               
               {isLoaded ? (
-                <motion.div layoutId="hero-break" initial={{ color: "#FFFFFF", opacity: 1 }} animate={{ color: "#102A43", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap mt-2 relative w-max">
+                <motion.div layoutId="hero-break" initial={{ color: "#FFFFFF", opacity: 1 }} animate={{ color: "#FFFFFF", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap mt-2 relative w-max">
                   <motion.span className="relative z-10 inline-block">BREAK.</motion.span>
                   <motion.span className="absolute left-0 top-0 z-0 text-brand-blue mix-blend-screen inline-block opacity-0">BREAK.</motion.span>
                 </motion.div>
               ) : (
-                <div style={{ color: "#102A43" }} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap mt-2 relative w-max opacity-0">
+                <div style={{ color: "#FFFFFF" }} className="font-space-grotesk font-black text-7xl md:text-[8rem] lg:text-[10rem] tracking-tighter leading-[0.85] whitespace-nowrap mt-2 relative w-max opacity-0">
                   <span className="relative z-10 inline-block">BREAK.</span>
                   <span className="absolute left-0 top-0 z-0 opacity-0 inline-block">BREAK.</span>
                 </div>
@@ -245,11 +255,11 @@ export function HeroSection() {
               animate={isLoaded ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
               transition={{ duration: 0.8, delay: 0.6, ease: premiumEase }}
             >
-              <p className="text-xl md:text-2xl font-bold mb-6 max-w-xl text-brand-navy/80 font-inter">
+              <p className="text-xl md:text-2xl font-bold mb-6 max-w-xl text-brand-light-blue/85 font-inter">
                 More than a coding club. A community where developers, designers, problem-solvers, and curious minds build projects, host events, compete, and grow together.
               </p>
               <div className="flex flex-col sm:flex-row gap-6 items-center">
-                <Button variant="primary" size="lg">
+                <Button variant="secondary" size="lg">
                   Become a Member <ArrowRight className="ml-2 w-6 h-6" />
                 </Button>
               </div>
@@ -268,19 +278,19 @@ export function HeroSection() {
                     initial={{ height: 0 }}
                     animate={{ height: "100%" }}
                     transition={{ duration: 0.8, delay: 0.3, ease: premiumEase }}
-                    className="hidden lg:block absolute left-0 top-0 w-[2px] bg-brand-blue/30"
+                    className="hidden lg:block absolute left-0 top-0 w-[2px] bg-brand-blue/50"
                   />
-                  <motion.span layoutId="acm-title" initial={{ color: "#FFFFFF", opacity: 1 }} animate={{ color: "#102A43", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-black text-5xl lg:text-[6rem] tracking-tighter leading-none">ACM</motion.span>
-                  <motion.span layoutId="acm-subtitle" initial={{ color: "#3B82F6", opacity: 1 }} animate={{ color: "#102A43", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-bold text-xl lg:text-2xl tracking-widest uppercase mt-2 lg:mt-3">STUDENT CHAPTER</motion.span>
-                  <motion.div layoutId="acm-divider-horizontal" transition={morphTransition} className="w-16 lg:w-20 h-[3px] bg-brand-blue/50 my-5 rounded-full"></motion.div>
-                  <motion.span layoutId="acm-location" initial={{ color: "rgba(255, 255, 255, 0.8)", opacity: 1 }} animate={{ color: "rgba(10, 17, 40, 0.8)", opacity: 1 }} transition={morphTransition} className="font-inter font-bold text-sm lg:text-base uppercase tracking-[0.4em]">VIT BHOPAL</motion.span>
+                  <motion.span layoutId="acm-title" initial={{ color: "#FFFFFF", opacity: 1 }} animate={{ color: "#FFFFFF", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-black text-5xl lg:text-[6rem] tracking-tighter leading-none">ACM</motion.span>
+                  <motion.span layoutId="acm-subtitle" initial={{ color: "#3B82F6", opacity: 1 }} animate={{ color: "#3B82F6", opacity: 1 }} transition={morphTransition} className="font-space-grotesk font-bold text-xl lg:text-2xl tracking-widest uppercase mt-2 lg:mt-3">STUDENT CHAPTER</motion.span>
+                  <motion.div layoutId="acm-divider-horizontal" transition={morphTransition} className="w-16 lg:w-20 h-[3px] bg-brand-blue/60 my-5 rounded-full"></motion.div>
+                  <motion.span layoutId="acm-location" initial={{ color: "rgba(255, 255, 255, 0.8)", opacity: 1 }} animate={{ color: "rgba(255, 255, 255, 0.8)", opacity: 1 }} transition={morphTransition} className="font-inter font-bold text-sm lg:text-base uppercase tracking-[0.4em]">VIT BHOPAL</motion.span>
                 </motion.div>
              ) : (
                <div className="flex flex-col items-center lg:items-start lg:pl-10 lg:py-6 transform scale-100 origin-left relative opacity-0">
-                  <span style={{ color: "#102A43" }} className="font-space-grotesk font-black text-5xl lg:text-[6rem] tracking-tighter leading-none">ACM</span>
-                  <span style={{ color: "#102A43" }} className="font-space-grotesk font-bold text-xl lg:text-2xl tracking-widest uppercase mt-2 lg:mt-3">STUDENT CHAPTER</span>
-                  <div className="w-16 lg:w-20 h-[3px] bg-brand-blue/50 my-5 rounded-full"></div>
-                  <span style={{ color: "rgba(10, 17, 40, 0.8)" }} className="font-inter font-bold text-sm lg:text-base uppercase tracking-[0.4em]">VIT BHOPAL</span>
+                  <span style={{ color: "#FFFFFF" }} className="font-space-grotesk font-black text-5xl lg:text-[6rem] tracking-tighter leading-none">ACM</span>
+                  <span style={{ color: "#3B82F6" }} className="font-space-grotesk font-bold text-xl lg:text-2xl tracking-widest uppercase mt-2 lg:mt-3">STUDENT CHAPTER</span>
+                  <div className="w-16 lg:w-20 h-[3px] bg-brand-blue/60 my-5 rounded-full"></div>
+                  <span style={{ color: "rgba(255, 255, 255, 0.8)" }} className="font-inter font-bold text-sm lg:text-base uppercase tracking-[0.4em]">VIT BHOPAL</span>
                </div>
              )}
 
