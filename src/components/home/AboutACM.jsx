@@ -94,7 +94,7 @@ export function AboutACM() {
                   <div className="border-b-[2px] border-brand-light-blue pb-6">
                     <h3 className="text-3xl font-black font-space-grotesk mb-3 text-brand-navy">ACM Global</h3>
                     <p className="font-medium font-inter text-brand-navy/80">
-                      The Association for Computing Machinery is the world's largest educational and scientific computing society, delivering resources that advance computing as a profession.
+                      The Association for Computing Machinery is the world&apos;s largest educational and scientific computing society, delivering resources that advance computing as a profession.
                     </p>
                   </div>
 

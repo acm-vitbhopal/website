@@ -92,7 +92,7 @@ export function AcmInitiatives() {
             </div>
             <h2 className="text-5xl md:text-7xl font-black mb-6 text-brand-navy">The ACM Advantage</h2>
             <p className="text-xl font-bold font-inter text-brand-navy/70 max-w-2xl mx-auto">
-              We aren't just a college club. We are an official chapter of the world's largest educational and scientific computing society.
+              We aren&apos;t just a college club. We are an official chapter of the world&apos;s largest educational and scientific computing society.
             </p>
           </motion.div>
 

@@ -26,7 +26,7 @@ export function Membership() {
           <h2 className="text-6xl md:text-8xl font-black mb-6 text-brand-navy">Join Our Ranks!</h2>
           <p className="text-xl md:text-2xl font-bold font-inter text-brand-navy/80 max-w-3xl">
             Step into a thriving tech community where ideas turn into impact. 
-            As a member of ACM Student Chapter VIT Bhopal, you'll gain hands-on experience, 
+            As a member of ACM Student Chapter VIT Bhopal, you&apos;ll gain hands-on experience, 
             expand your network, and unlock opportunities designed to accelerate your journey in technology.
           </p>
         </div>

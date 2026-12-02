@@ -15,7 +15,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  ktitle: "ACM Student Chapter | VIT Bhopal",
+  title: "ACM Student Chapter | VIT Bhopal",
   description: "Official website of the ACM Student Chapter at VIT Bhopal University.",
 };
 
