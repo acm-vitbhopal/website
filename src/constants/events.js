@@ -1,15 +1,15 @@
 ﻿export const EVENTS_DATA = [
   
   {
-    id: "evt-2",
-    title: "CODE BLACK Hackathon",
-    date: "Nov 01 - Nov 03, 2026",
-    time: "48 Hours",
-    location: "Auditorium",
-    description: "Our flagship 48-hour hackathon. Build innovative solutions, win prizes, and network with industry leaders.",
+    id: "evt-jan-2027",
+    title: "Coming Soon — Next Chapter",
+    date: "Early January 2027 (Tentatively 9 Jan)",
+    time: "TBA",
+    location: "VIT Bhopal Campus",
+    description: "Something new is in the works for the first week of January. Details, theme, and registrations will be revealed soon — stay tuned.",
     type: "Upcoming",
-    category: "Hackathon",
-    color: "pink",
+    category: "Teaser",
+    color: "blue",
   },
   {
     id: "evt-3",

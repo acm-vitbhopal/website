@@ -170,10 +170,10 @@ function DesktopGalleryTrack({ images }) {
               }`}
             >
               <p className="text-brand-light-blue/75 font-inter text-xs md:text-sm uppercase tracking-[0.24em] font-semibold mb-5">
-                ACM VIT Bhopal&apos;s First Offline Hackathon · 2026
+                ACM VIT Bhopal × EVAM Labs · 10 &amp; 12 Sep 2026
               </p>
               <Link
-                href="/events"
+                href="/events/beyond-the-prompt"
                 className="group inline-flex flex-col items-center justify-center"
               >
                 <div className="flex items-center gap-4 border-b-2 border-brand-blue pb-2.5 mb-2.5">
@@ -183,7 +183,7 @@ function DesktopGalleryTrack({ images }) {
                   <ArrowRight className="text-brand-blue w-7 h-7 transform group-hover:translate-x-2 transition-transform duration-300" />
                 </div>
                 <span className="text-brand-light-blue/70 font-inter text-xs font-semibold uppercase tracking-[0.2em] group-hover:text-brand-light-blue transition-colors duration-300">
-                  View full gallery
+                  Event recap &amp; full gallery
                 </span>
               </Link>
             </motion.div>
@@ -293,10 +293,10 @@ function MobileEditorial({ images }) {
       {/* CTA */}
       <div className="pt-4 flex flex-col items-start gap-4">
         <p className="text-white/65 font-inter text-xs uppercase tracking-[0.2em] font-semibold">
-          ACM VIT Bhopal&apos;s first offline hackathon
+          ACM VIT Bhopal × EVAM Labs · 10 &amp; 12 Sep 2026
         </p>
         <Link
-          href="/events"
+          href="/events/beyond-the-prompt"
           className="group flex items-center gap-4 border-b-2 border-brand-blue pb-2"
         >
           <span className="text-3xl font-space-grotesk font-black text-white uppercase tracking-tighter">
